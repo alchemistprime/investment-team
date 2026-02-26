@@ -18,8 +18,6 @@ chat:
 
     risk-officer:
       - "What's the risk profile of NVDA at a $2M position?"
-      - "How much portfolio risk does adding META create?"
-      - "What's the maximum drawdown scenario for TSLA?"
       - "What's the squeeze risk if we short TSLA at $1M?"
       - "Assess the short-specific risks for a $500K BYND short"
 
@@ -27,8 +25,6 @@ chat:
       - "Analyze Tesla as a potential short candidate"
       - "Screen BYND for short thesis red flags"
       - "What are the biggest short opportunities in tech right now?"
-      - "Check insider selling patterns for DASH"
-      - "Evaluate earnings quality concerns for SNOW"
 
     knowledge-agent:
       - "What does our research say about NVIDIA?"
@@ -58,7 +54,6 @@ chat:
     broadcast-team:
       - "Full committee review: evaluate TSLA for $2M"
       - "All analysts: assess NVDA for our portfolio"
-      - "Committee vote: should we invest in META?"
       - "All analysts: evaluate DASH as a short candidate"
 
     task-team:
