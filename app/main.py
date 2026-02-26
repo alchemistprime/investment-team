@@ -20,11 +20,12 @@ from agents import (
     market_analyst,
     memo_writer,
     risk_officer,
+    short_thesis_analyst,
     technical_analyst,
 )
 from db import get_postgres_db
-from teams import broadcast_team, coordinate_team, route_team, task_team
-from workflows import investment_workflow
+from teams import broadcast_team, coordinate_team, route_team, short_research_team, task_team
+from workflows import investment_workflow, short_research_workflow
 
 # ---------------------------------------------------------------------------
 # Create AgentOS
@@ -39,12 +40,13 @@ agent_os = AgentOS(
         financial_analyst,
         technical_analyst,
         risk_officer,
+        short_thesis_analyst,
         knowledge_agent,
         memo_writer,
         committee_chair,
     ],
-    teams=[coordinate_team, route_team, broadcast_team, task_team],
-    workflows=[investment_workflow],
+    teams=[coordinate_team, route_team, broadcast_team, task_team, short_research_team],
+    workflows=[investment_workflow, short_research_workflow],
     config=str(Path(__file__).parent / "config.yaml"),
 )
 

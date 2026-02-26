@@ -20,6 +20,15 @@ chat:
       - "What's the risk profile of NVDA at a $2M position?"
       - "How much portfolio risk does adding META create?"
       - "What's the maximum drawdown scenario for TSLA?"
+      - "What's the squeeze risk if we short TSLA at $1M?"
+      - "Assess the short-specific risks for a $500K BYND short"
+
+    short-thesis-analyst:
+      - "Analyze Tesla as a potential short candidate"
+      - "Screen BYND for short thesis red flags"
+      - "What are the biggest short opportunities in tech right now?"
+      - "Check insider selling patterns for DASH"
+      - "Evaluate earnings quality concerns for SNOW"
 
     knowledge-agent:
       - "What does our research say about NVIDIA?"
@@ -33,6 +42,7 @@ chat:
     committee-chair:
       - "Should we invest in NVIDIA? Give me a final decision."
       - "How should we allocate $3M across AI stocks?"
+      - "Should we short Tesla? Give me a final SHORT or PASS decision."
 
     # Teams
     coordinate-team:
@@ -49,14 +59,25 @@ chat:
       - "Full committee review: evaluate TSLA for $2M"
       - "All analysts: assess NVDA for our portfolio"
       - "Committee vote: should we invest in META?"
+      - "All analysts: evaluate DASH as a short candidate"
 
     task-team:
       - "Deploy $10M across the top 5 AI stocks"
       - "Build a diversified tech portfolio under $5M"
       - "Rebalance our portfolio to reduce risk"
 
+    short-research-team:
+      - "Evaluate Tesla as a short candidate"
+      - "Screen the top overvalued tech stocks for short opportunities"
+      - "Should we short SNOW? Full analysis please."
+
     # Workflows
     investment-workflow:
       - "Run full investment review on NVIDIA"
       - "Process AAPL through the investment pipeline"
       - "Standard review: evaluate GOOGL for purchase"
+
+    short-research-workflow:
+      - "Run full short thesis review on Tesla"
+      - "Process DASH through the short research pipeline"
+      - "Standard short review: evaluate SNOW for shorting"

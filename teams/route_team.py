@@ -16,6 +16,7 @@ from agents import (
     market_analyst,
     memo_writer,
     risk_officer,
+    short_thesis_analyst,
     technical_analyst,
 )
 
@@ -29,6 +30,7 @@ route_team = Team(
         financial_analyst,
         technical_analyst,
         risk_officer,
+        short_thesis_analyst,
         knowledge_agent,
         memo_writer,
         committee_chair,
@@ -39,6 +41,7 @@ route_team = Team(
         "- Fundamentals/valuation/financials → Financial Analyst",
         "- Price action/charts/momentum → Technical Analyst",
         "- Risk/downside/position sizing → Risk Officer",
+        "- Short candidates/bear thesis/red flags/insider selling → Short Thesis Analyst",
         "- Research/past analysis/company deep dives → Knowledge Agent",
         "- Write a memo → Memo Writer",
         "- Final decisions/allocations → Committee Chair",

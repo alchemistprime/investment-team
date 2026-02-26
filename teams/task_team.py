@@ -16,6 +16,7 @@ from agents import (
     market_analyst,
     memo_writer,
     risk_officer,
+    short_thesis_analyst,
     technical_analyst,
 )
 from agents.settings import team_learnings
@@ -30,14 +31,17 @@ task_team = Team(
         financial_analyst,
         technical_analyst,
         risk_officer,
+        short_thesis_analyst,
         knowledge_agent,
         memo_writer,
     ],
     instructions=[
         "Decompose complex investment tasks into sub-tasks with dependencies.",
         "Assign each sub-task to the most appropriate analyst.",
+        "For short-related tasks: always start with Short Thesis Analyst for initial screening.",
         "Parallelize independent tasks (e.g., fundamentals + technicals).",
         "Ensure risk assessment happens after fundamental + technical analysis.",
+        "For short positions: Risk Officer must assess squeeze risk and borrow economics.",
         "Memo writing should be the final step after all analysis is complete.",
     ],
     learning=LearningMachine(

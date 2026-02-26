@@ -1,1 +1,2 @@
 from workflows.investment_workflow import investment_workflow
+from workflows.short_research_workflow import short_research_workflow

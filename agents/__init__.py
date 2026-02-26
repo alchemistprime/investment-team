@@ -4,4 +4,5 @@ from agents.knowledge_agent import knowledge_agent
 from agents.market_analyst import market_analyst
 from agents.memo_writer import memo_writer
 from agents.risk_officer import risk_officer
+from agents.short_thesis_analyst import short_thesis_analyst
 from agents.technical_analyst import technical_analyst
